@@ -1,0 +1,8 @@
+streamlit
+newspaper3k
+sentence-transformers
+faiss-cpu
+transformers
+torch
+lxml_html_clean
+torchvision
